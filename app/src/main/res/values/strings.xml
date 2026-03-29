@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Advanced Calculator</string>
+    <string name="title_calculator">Калькулятор</string>
+    <string name="title_converter">Конвертер</string>
+    <string name="title_history">Історія</string>
+
+    <string-array name="converter_categories">
+        <item>Довжина</item>
+        <item>Вага</item>
+    </string-array>
+
+    <string-array name="length_units">
+        <item>Міліметри (mm)</item>
+        <item>Сантиметри (cm)</item>
+        <item>Метри (m)</item>
+        <item>Кілометри (km)</item>
+    </string-array>
+
+    <string-array name="weight_units">
+        <item>Грами (g)</item>
+        <item>Кілограми (kg)</item>
+        <item>Тонни (t)</item>
+    </string-array>
+</resources>
